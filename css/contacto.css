@@ -1,0 +1,217 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Playfair+Display:ital ,wght@0,400..900;1,400..900&family=Purple+Purse&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    list-style: none;
+     font-family: "Playfair Display", serif;
+     font-optical-sizing: auto;
+     font-weight: weight;
+    font-style: normal;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.header{
+    
+    background-position: top center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    min-height: 15vh;
+    padding: 50px 0 0 0;
+}
+.menu{
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-betweens;
+}
+.logo{
+    color: black;
+    font-size: 25px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+.menu .navbar ul li{
+    position: relative;
+    float: left;
+}
+.menu .navbar ul li a{
+    font-size: 18px;
+    color: #001f36;
+    padding: 20px;
+    display: block;
+    font-weight: 600;
+}
+.menu .navbar ul li a:hover{
+    color: #fcf5f0;
+}
+#menu{
+    display: none;
+}
+
+.menu-icono{
+    width: 50px;
+
+}
+.menu label{
+    display: none;
+    cursor: pointer;
+}
+.header-txt{
+    width: 50%;
+    padding: 75px;
+}
+.header-txt h1{
+    font-size: 45px;
+    color: #130743;
+    line-height: 1;
+    margin-bottom: 25px;
+    text-transform: capitalize;
+}
+p{
+    font-size: 17px;
+    color: #2c2229;
+    margin-bottom: 35px;
+}
+h2{
+    font-size: 40px;
+    line-height: 1;
+    color: #000593;
+    margin-bottom: 25px;
+}
+main {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+main h2 {
+  text-align: center;
+  font-size: 36px;
+  color: #000593;
+  margin-bottom: 40px;
+}
+
+.formulario-contacto-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.formulario-pregunta,.info-contacto {
+  flex: 1;
+  background-color: #f3eeed;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.formulario-pregunta form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #001f36;
+}
+
+input, textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  width: fit-content;
+  padding: 10px 20px;
+  background-color: #000593;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #002f91;
+}
+
+.info-contacto h3 {
+  margin-bottom: 15px;
+  color: #130743;
+}
+
+.info-contacto p {
+  margin-bottom: 10px;
+  color: #2c2229;
+}
+
+footer {
+  background-color:#c0b7e6;
+    text-align: center;
+    padding: 25px;
+}
+@media(max-width:991px){
+    .menu{
+    padding: 20px;
+}
+    .menu label{
+        display: initial;
+    }
+    .menu .navbar{
+        position: absolute;
+        top: 100px;
+        right: 0;
+        left: 0;
+        background-color: #c0b7e6;
+        display: none;
+    }
+    .menu .navbar ul li a:hover{
+        color: burlywood;
+    }
+    .menu .navbar ul li{
+        width: 100%;
+    }
+    #menu:checked ~ .navbar{
+        display: initial;
+    }
+    .header{
+        background-position:left ;
+        min-height: 0vh;
+        padding: 100px 30px;
+    }
+    .header-txt{
+        width: 100%;
+        text-align: center;
+        padding: 0;
+    }
+    .about{
+        padding: 30px;
+        flex-direction: column;
+    }
+    .about-img{
+        width: 150px;
+        margin: 0 15px;
+    }
+}
